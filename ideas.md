@@ -1,4 +1,4 @@
-
+# New ideas
 There is a collection of new ideas which may extend Kaira in the future.
 
 ## Open more than one project
